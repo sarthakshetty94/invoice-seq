@@ -1,0 +1,18 @@
+{
+  "name": "invoice-seq",
+  "version": "1.0.0",
+  "description": "Gapless, concurrency-safe invoice and receipt numbers for Indian GST: April-March reset, 16-character rule, voids that keep their number, and an audit log. SQLite, zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "bin": { "invoice-seq": "bin/invoice-seq.js" },
+  "files": ["src", "bin"],
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test \"test/*.test.js\"" },
+  "keywords": ["invoice", "invoice-number", "gapless", "gst", "india", "sqlite", "cli"],
+  "author": "Vinay Kumar",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/vinay-tr/invoice-seq.git" },
+  "bugs": "https://github.com/vinay-tr/invoice-seq/issues",
+  "homepage": "https://github.com/vinay-tr/invoice-seq#readme"
+}
